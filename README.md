@@ -23,3 +23,7 @@ Developed an interactive sales dashboard using Microsoft Excel to analyze sales 
 
 **Project Outcome**
 Created a centralized and interactive reporting dashboard that enables users to explore sales performance across multiple dimensions, identify revenue trends, compare business segments and monitor key sales indicators.
+
+[click here to go to dashboard](XYZ_Electronics_Sales_Dashboard.xlsx)
+
+![Dashboard Preview](xyz electronic sales dashboard.png)
