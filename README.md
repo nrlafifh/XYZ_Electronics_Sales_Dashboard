@@ -1,8 +1,8 @@
 # XYZ_Electronics_Sales_Dashboard
-Project Overview
+**Project Overview**
 Developed an interactive sales dashboard using Microsoft Excel to analyze sales performance and provide insights into revenue, orders, product categories, sales channels and regional performance. The dashboard transforms raw sales transaction data into meaningful visualizations to support data-driven decision-making.
 
-Key Features & Analysis
+**Key Features & Analysis**
 📌Sales Performance KPIs: Displayed total revenue, total orders, quantity sold and average order value.
 📌Revenue Trends: Analyzed monthly revenue patterns to identify sales trends and fluctuations.
 📌Regional Performance: Compared revenue contributions across five regions.
@@ -11,7 +11,7 @@ Key Features & Analysis
 📌Top-Selling Products: Identified the top five products based on revenue.
 📌Interactive Filters: Implemented slicers for Region, Year, Quarter, Month, Day, Sales Channel, Customer Type and Product Category.
 
-Tools & Skills Demonstrated
+**Tools & Skills Demonstrated**
 📌Microsoft Excel
 📌Data Cleaning & Preparation
 📌Pivot Tables & Pivot Charts
@@ -21,7 +21,7 @@ Tools & Skills Demonstrated
 📌Sales Performance Analysis
 📌Dashboard Design & Reporting
 
-Project Outcome
+**Project Outcome**
 Created a centralized and interactive reporting dashboard that enables users to explore sales performance across multiple dimensions, identify revenue trends, compare business segments and monitor key sales indicators.
 
 ![Dashboard Preview](xyz electronic sales dashboard.png)
