@@ -26,4 +26,4 @@ Created a centralized and interactive reporting dashboard that enables users to 
 
 [click here to go to dashboard](XYZ_Electronics_Sales_Dashboard.xlsx)
 
-![Dashboard Preview](xyz electronic sales dashboard.png)
+![Dashboard Preview](xyz-electronic-sales-dashboard.png)
